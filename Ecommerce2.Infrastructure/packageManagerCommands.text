@@ -1,0 +1,5 @@
+PM> Add-Migration "InitialCreate" -o Migrations -context Ecommerce2Context
+
+PM> Remove-Migration
+
+PM> Update-Database 0
